@@ -1,4 +1,4 @@
-package starter.spring.lab.starter.model.enums;
+package com.template.example.model.enums;
 
 public enum RequestType {
     INSERT,
